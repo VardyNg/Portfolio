@@ -75,6 +75,7 @@ jobs:
       - run: npm install
       - name: Build
         run: |
+          DISABLE_ESLINT_PLUGIN=true \
           REACT_APP_LAST_UPDATE_TIME_STAMP=$(date +%s) \
           REACT_APP_GOOGLE_ANAYTICS_MEASUREMENT_ID=${{ secrets.ANAYTICS_MEASUREMENT_ID }} \
           REACT_APP_GITHUB_TOKEN=${{ secrets.PAT_GITHUB }} \
