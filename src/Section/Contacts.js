@@ -16,7 +16,7 @@ const WhiteTextTypography = withStyles({
   }
 })(Typography);
 
-const contactEmail = "vardy@vardyng.com"
+const contactEmail = "vardy@vardy.dev"
 
 function Contacts(){
   
