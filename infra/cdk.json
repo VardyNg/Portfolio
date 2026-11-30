@@ -1,0 +1,8 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/portfolio.ts",
+  "context": {
+    "domainName": "vardy.dev",
+    "githubRepo": "VardyNg/Portfolio",
+    "deployBranch": "prod"
+  }
+}
