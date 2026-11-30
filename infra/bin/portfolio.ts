@@ -10,4 +10,8 @@ new PortfolioStack(app, "PortfolioStack", {
     region: "ap-east-1",
   },
   domainName: app.node.getContext("domainName"),
+  // No `cdk bootstrap` needed: deploy straight with the GitHub Actions
+  // credentials (role portfolio-deployer). This works because the stack has
+  // no assets and the template is small.
+  synthesizer: new cdk.LegacyStackSynthesizer(),
 });
