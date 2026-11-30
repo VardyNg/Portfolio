@@ -25,3 +25,8 @@ terraform/.terraform.lock.hcl
 terraform/.terraform/providers/registry.terraform.io/hashicorp/aws/4.17.1/darwin_arm64/terraform-provider-aws_v4.17.1_x5
 terraform/terraform.tfstate.backup
 terraform/terraform.tfstate
+
+# CDK
+infra/node_modules
+infra/cdk.out
+infra/dist
